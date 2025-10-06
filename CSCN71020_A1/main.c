@@ -23,8 +23,12 @@ void main() {
 	{
 	case 1:
 		add();
+		// Added break statement
+		break;
 	case 2:
 		subtract();
+		// Added break statement
+		break;
 	}
 
 }
