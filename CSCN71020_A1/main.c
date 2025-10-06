@@ -3,6 +3,8 @@
 void printWelcomeMenu();
 void printOptions();
 void add();
+// Added subtract function variable
+void subtract();
 
 
 void main() {
@@ -16,10 +18,13 @@ void main() {
 	printf("Enter operation number: ");
 	scanf_s("%1o", &inputNum);
 
+	// Added case 2
 	switch (inputNum)
 	{
 	case 1:
 		add();
+	case 2:
+		subtract();
 	}
 
 }
@@ -44,4 +49,15 @@ void add() {
 	scanf_s("%lf", &num2);
 	result = num1 + num2;
 	printf("%lf + %lf = %lf\n", num1, num2, result);
+}
+
+void subtract() {
+	double num1, num2, result;
+	printf("Enter the first value:");
+	scanf_s("%lf", &num1);
+	printf("Enter the second value:");
+	scanf_s("%lf", &num2);
+	// Replaced + with -
+	result = num1 - num2;
+	printf("%lf - %lf = %lf\n", num1, num2, result);
 }
